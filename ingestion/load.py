@@ -22,8 +22,7 @@ def load_company(ticker: str, cik: int) -> int:
             insert(Fact).values(rows).on_conflict_do_nothing().returning(Fact.id)
         ).all()
 
-    return len(new_ids)uv run python -m ingestion.load
-uv run python -m ingestion.load
+    return len(new_ids)
 
 
 if __name__ == "__main__":

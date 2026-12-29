@@ -15,6 +15,8 @@ class Settings(BaseSettings):
     postgres_host: str = "localhost"
     postgres_port: int = 5432
 
+    sec_user_agent: str
+
     @property
     def database_url(self) -> URL:
         return URL.create(
